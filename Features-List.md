@@ -1,4 +1,4 @@
-### SPOTS
+### Spots
 * Create spots
 * Read spots
 * Update spots
